@@ -18,6 +18,14 @@
 
   html {
     scroll-behavior: smooth;
+    scrollbar-width: none;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  html::-webkit-scrollbar {
+    display: none;
   }
 
   body {
@@ -27,24 +35,20 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    overflow-x: clip;
   }
 
   ::selection {
     background-color: var(--gold);
     color: var(--charcoal);
-  }
-
-  ::-webkit-scrollbar {
-    width: 6px;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: #1a1816;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: var(--gold);
-    border-radius: 3px;
   }
 }
 
